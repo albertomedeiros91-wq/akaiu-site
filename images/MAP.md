@@ -19,7 +19,7 @@ gere um `.webp` com o mesmo nome (ou altere o `src=` no `index.html`).
 | MARCA-2..4.webp | Cards de Impacto Social/Ambiental/Cultural | A MARCA - SEGUNDA PARTE 1/2/3.PNG |
 | CONTATO-1.webp | Seção Fale Conosco | FALE CONOSCO - FINAL.png |
 | PARCEIROS-1..11.png | Logos dos parceiros | — |
-| og-akaiu-v3.jpg | Imagem de compartilhamento (WhatsApp/redes) 2400×1260 | gerada a partir da marca |
+| og-akaiu-v4.jpg | Imagem de compartilhamento (WhatsApp/redes) 1200×630 | gerada a partir da marca |
 
 ## Identidade (pasta `images/brand/`)
 | Arquivo | O que é |
